@@ -1,4 +1,5 @@
-The planet shape is a standard sphere (or cube) where every vertex is pushed outwards based on a math formula in the `vertexShader`.
+The planet shape is a standard sphere (or cube) where every vertex is pushed outwards based on a math formula (simplex Noise and Fractal Brownian Motion (FBM) in the `vertexShader`.
+
 
 #### Core Logic:
 
