@@ -1,6 +1,6 @@
 #### Core Logic:
 
-* Random Point: Pick a random spot on the sphere.
+* Random Point: Pick a random spot on the planet
 
 * Height Check: Run the exact same noise math as the shader (samplePlanetHeight) to see how high the ground is at that spot.
 
